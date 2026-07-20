@@ -1,0 +1,11 @@
+app = "status-bot"
+
+[build]
+  command = "pip install -r requirements.txt"
+
+[[services]]
+  internal_port = 8080
+  protocol = "tcp"
+
+[vm]
+  memory = "256mb"
